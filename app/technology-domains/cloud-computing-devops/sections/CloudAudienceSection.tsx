@@ -46,7 +46,7 @@ export default function CloudAudienceSection() {
 
               {/* CTA */}
               <Link
-                href="/contact?topic=cloud-devops-workshop"
+                href="/request-a-workshop"
                 className="relative z-10 mt-auto inline-flex items-center gap-2 text-[13px] text-sky-400 transition-colors hover:text-sky-300 hover:underline"
               >
                 Discuss a session

@@ -58,7 +58,7 @@ const quickLinks = [
 ];
 
 const exploreLinks = [
-  { label: "Who We Empower", href: "/#workshops" },
+  { label: "Who We Empower", href: "/#who-we-serve" },
   { label: "Testimonials", href: "/#testimonials" },
   { label: "Why Choose us", href: "/#why-skills-bridge-labs" },
   { label: "Contact Us", href: "/#contact-us" },
@@ -201,7 +201,7 @@ export default function Footer() {
                   <Mail size={14} />
                 </div>
                 <span className="break-all">
-                  hello@skillsbridgelabs.com
+                  info.skillsbridgelabs@gmail.com
                 </span>
               </a>
 

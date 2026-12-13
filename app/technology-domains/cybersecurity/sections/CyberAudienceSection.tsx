@@ -66,7 +66,7 @@ export default function CyberAudienceSection({ data }: Props) {
 
                 {/* CTA */}
                 <Link
-                  href="/contact?topic=cybersecurity-workshop"
+                  href="/request-a-workshop"
                   className="relative z-10 mt-auto inline-flex items-center gap-2 text-[13px] text-sky-300 transition-colors hover:text-sky-200 hover:underline"
                 >
                   Discuss a session
